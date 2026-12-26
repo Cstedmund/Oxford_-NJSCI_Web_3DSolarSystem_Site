@@ -1,9 +1,9 @@
-const cacheName = "oupchina-Oxford_ NJSCI_Web_3DSolarSystem-0.1.7.0";
+const cacheName = "oupchina-Oxford_ NJSCI_Web_3DSolarSystem-0.1.7.1";
 const contentToCache = [
-    "Build/8e8cffc41f843786a03d4fc71e6e5870.loader.js",
+    "Build/c00f83bcec2eca7a1cb1711eb1f9c912.loader.js",
     "Build/adeb2de7992b0886f3c4ec5f047f686d.framework.js",
-    "Build/b22b59100ac7527afd0d0397c57d6795.data",
-    "Build/27bcc32a7a0da3733e07479a4bb7a4c7.wasm",
+    "Build/d1797c1a71da8b72cc029c2aad02d044.data",
+    "Build/085888e15cbe55fc57b9e9db47d796c8.wasm",
     "TemplateData/style.css"
 
 ];
